@@ -11,7 +11,7 @@ export default async function handler(req, res) {
         const API_URL = "https://tuangpt.top/v1/chat/completions";
         const MODEL = "wormgpt";
 
-        if (API_KEY === "sk-worm-e8ff0bc2f554d83e0351e9d2e2c7feb68a3d2997e7715556") {
+        if (API_KEY === "DAN_API_KEY_CUA_MAY_VAO_DAY") {
             return res.status(500).json({
                 error: "Bạn chưa nhập API key"
             });
